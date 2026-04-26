@@ -1,6 +1,6 @@
 ;;; anisochromatic.el --- The colorscheme of Tomorrow!
 
-;; Copyright (c) 2023 Isomatte::Labs (MIT License)
+;; Copyright (c) 2023 Isomatter::Labs (MIT License)
 
 ;; Authors: Cooper Healy <m.cooper.healy@gmail.com>
 ;; URL: http://github.com/isomatter-labs/anisochromatic-emacs

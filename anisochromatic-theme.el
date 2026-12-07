@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 ;;; anisochromatic-theme.el --- The Colortheme of Tomorrow!
 
 ;; Copyright (c) 2023 Isomatter::Labs (MIT License)
